@@ -1,0 +1,6 @@
+# 构建产物
+*.exe
+
+# 验证码图片与答案
+captcha-*.png
+captcha-answer.txt
