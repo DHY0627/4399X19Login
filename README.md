@@ -1,6 +1,6 @@
 # wplauncher-go
 
-用 Go 实现的 **4399 → x19（我的世界中国版启动器）登录链路库**，完整复刻 [WPLauncherHelper](https://github.com/kawaiinekochanproject/WPLauncherHelper)（Kotlin）的核心逻辑，仅依赖 Go 标准库。
+用 Go 实现的 **4399 → x19（我的世界中国版启动器）登录链路库**，复刻 [WPLauncherHelper](https://github.com/kawaiinekochanproject/WPLauncherHelper)的4399登录及心跳逻辑。
 
 ```
 4399 账号密码 → OAuth 登录 → 4399 登录态 Cookie → uni_sauth → login-otp
@@ -43,3 +43,10 @@ session.StartHeartbeat(10 * time.Minute)
 - `user-token` 请求头由动态 token 算法生成；`authentication-otp` 与心跳载荷使用 16 个固定密钥的 AES-128-CBC 随机加密
 - 4399 返回的 JSON 数字字段可能是字符串（如 `"code":"100"`），解析时已做兼容
 - 与官方启动器行为一致：每次登录/心跳会使旧的 token 失效
+
+
+## 最后，感谢一下一位开发者，所有的代码都是他写的
+
+![Deepseek][def]
+
+[def]: https://fe-static.deepseek.com/chat/icon-192.png
